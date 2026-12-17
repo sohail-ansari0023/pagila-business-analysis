@@ -1,0 +1,4 @@
+PagilaEnv/
+
+# Environment variables and credentials
+.env
